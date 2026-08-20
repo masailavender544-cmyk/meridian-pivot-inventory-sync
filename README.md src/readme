@@ -1,0 +1,2 @@
+# meridian-pivot-inventory-sync
+Inventory synchronization service for Northstar Retail Co. demonstrating a mid-sprint pivot from polling to a webhook-based architecture.
